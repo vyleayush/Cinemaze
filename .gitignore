@@ -17,3 +17,11 @@ __pycache__/
 .vscode/
 .idea/
 *.log
+node_modules
+.next/
+out/
+*.tsbuildinfo
+.impeccable/review/
+.gravitas/
+!.env.example
+.vercel

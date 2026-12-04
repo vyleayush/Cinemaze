@@ -1,0 +1,22 @@
+{
+  "https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg": "./art/dune-poster.jpg",
+  "https://image.tmdb.org/t/p/w1280/pbrkL804c8yAv3zBZR4QPEafpAR.jpg": "./art/interstellar-backdrop.jpg",
+  "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg": "./art/interstellar-poster.jpg",
+  "https://image.tmdb.org/t/p/w1280/fm6KqXpk3M2HVveHwCrBSSBaO0V.jpg": "./art/oppenheimer-backdrop.jpg",
+  "https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg": "./art/oppenheimer-poster.jpg",
+  "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg": "./art/blade-runner-backdrop.jpg",
+  "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg": "./art/blade-runner-poster.jpg",
+  "https://image.tmdb.org/t/p/w1280/b0PlSFdDwbyK0cf5RxwDpaOJQvQ.jpg": "./art/batman-backdrop.jpg",
+  "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg": "./art/batman-poster.jpg",
+  "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg": "./art/arrival-backdrop.jpg",
+  "https://image.tmdb.org/t/p/w500/x2FJsf1ElAgr63Y3PNPtJrcmpoe.jpg": "./art/arrival-poster.jpg",
+  "https://image.tmdb.org/t/p/w1280/ixgFmf1X59PUZam2qbAfskx2gQr.jpg": "./art/severance-backdrop.jpg",
+  "https://image.tmdb.org/t/p/w500/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg": "./art/severance-poster.jpg",
+  "https://image.tmdb.org/t/p/w1280/uDgy6hyPd82kOHh6I95FLtLnj6p.jpg": "./art/last-of-us-backdrop.jpg",
+  "https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg": "./art/last-of-us-poster.jpg",
+  "https://image.tmdb.org/t/p/w1280/msqeiEyIRpPAtrCeRGFNZQ9tkJL.jpg": "./art/sintel-poster.jpg",
+  "https://image.tmdb.org/t/p/w1280/fOy6SL5Zs2PFcNXwqEPIDPrLB1q.jpg": "./art/tears-of-steel-poster.jpg",
+  "https://image.tmdb.org/t/p/w1280/xtdybjRRZ15mCrPOvEld305myys.jpg": "./art/big-buck-bunny-poster.jpg",
+  "https://image.tmdb.org/t/p/w1280/eZ239CUp1d6OryZEBPnO2n87gMG.jpg": "./art/dune-backdrop.jpg",
+  "https://image.tmdb.org/t/p/w1280/9bJDwuhza19HQcYA99FeslLYmUm.jpg": "./art/elephants-dream-backdrop.jpg"
+}
